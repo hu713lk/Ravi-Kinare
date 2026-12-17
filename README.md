@@ -46,3 +46,7 @@ through an immersive and meaningful gaming experience.
 ## Credits
 
 Created by Veer Sangha.
+
+## Screenshots
+
+<img width="630" height="500" alt="Cover Image" src="https://github.com/user-attachments/assets/988d2458-c45e-4045-a5ab-18a48b594ce1" />
